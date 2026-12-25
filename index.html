@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arya Gawade — The Tailor</title>
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="apple-touch-icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Cursor thread trail -->
+<div class="thread-cursor" id="threadCursor"></div>
+
+<!-- Loader -->
+<div class="loader" id="loader">
+  <svg class="loader-needle" viewBox="0 0 100 300" width="60">
+    <ellipse cx="50" cy="40" rx="10" ry="22" fill="none" stroke="#FFF3D6" stroke-width="4"/>
+    <line x1="50" y1="62" x2="50" y2="280" stroke="#FFF3D6" stroke-width="4"/>
+    <path class="loader-thread" d="M50,280 Q30,290 50,300" fill="none" stroke="#FF8FAB" stroke-width="3"/>
+  </svg>
+  <p>stitching things together…</p>
+</div>
+
+<!-- NAV -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+<a href="#home" class="nav-logo">
+  <img src="logo.png" alt="Arya Gawade - The Tailor" class="nav-logo-img">
+  Arya Gawade
+</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="https://wa.me/919819032584" class="nav-whatsapp" id="navWhatsapp" aria-label="Chat on WhatsApp">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M17.6 6.32A8.86 8.86 0 0 0 12.02 3.5c-4.9 0-8.9 4-8.9 8.9 0 1.57.4 3.1 1.18 4.44L3 21l4.3-1.27a8.84 8.84 0 0 0 4.7 1.34h.01c4.9 0 8.9-4 8.9-8.9a8.86 8.86 0 0 0-3.31-5.85zm-5.58 13.7h-.01a7.4 7.4 0 0 1-3.77-1.03l-.27-.16-2.8.82.85-2.74-.18-.28a7.39 7.39 0 0 1-1.13-3.93c0-4.08 3.32-7.4 7.41-7.4 1.98 0 3.83.77 5.23 2.17a7.34 7.34 0 0 1 2.17 5.24c0 4.08-3.32 7.4-7.4 7.4z"/></svg>
+      Chat
+    </a>
+    <button class="nav-burger" id="navBurger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="home">
+  <div class="hero-silk" aria-hidden="true">
+    <svg viewBox="0 0 800 800" class="silk-svg">
+      <defs>
+        <linearGradient id="silkGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#FFD86B"/>
+          <stop offset="55%" stop-color="#FFC94A"/>
+          <stop offset="100%" stop-color="#E8932E"/>
+        </linearGradient>
+      </defs>
+      <path class="silk-path" fill="url(#silkGrad)" d="M620,80 C740,140 760,330 700,460 C650,570 520,560 480,680 C450,760 540,800 460,800 C300,800 250,650 320,520 C380,410 280,360 320,250 C360,140 500,20 620,80 Z"/>
+    </svg>
+  </div>
+
+  <div class="hero-grid">
+    <div class="hero-content">
+      <div class="hero-badge" data-aos>
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><circle cx="12" cy="12" r="3"/></svg>
+        Bespoke tailoring, stitched with love
+      </div>
+
+      <h1 class="hero-title">
+        <span class="line" data-split>Arya Gawade</span>
+        <span class="line accent" data-split>— The Tailor</span>
+      </h1>
+
+      <p class="hero-sub" data-aos>Custom stitching, designer blouses, dresses &amp; kurtis — made to fit you, not the other way around.</p>
+
+      <div class="hero-cta" data-aos>
+        <a href="#" class="btn btn-primary" id="heroWhatsapp">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M17.6 6.32A8.86 8.86 0 0 0 12.02 3.5c-4.9 0-8.9 4-8.9 8.9 0 1.57.4 3.1 1.18 4.44L3 21l4.3-1.27a8.84 8.84 0 0 0 4.7 1.34h.01c4.9 0 8.9-4 8.9-8.9a8.86 8.86 0 0 0-3.31-5.85zm-5.58 13.7h-.01a7.4 7.4 0 0 1-3.77-1.03l-.27-.16-2.8.82.85-2.74-.18-.28a7.39 7.39 0 0 1-1.13-3.93c0-4.08 3.32-7.4 7.41-7.4 1.98 0 3.83.77 5.23 2.17a7.34 7.34 0 0 1 2.17 5.24c0 4.08-3.32 7.4-7.4 7.4z"/></svg>
+          Message on WhatsApp
+        </a>
+        <a href="#gallery" class="btn btn-ghost">View Work</a>
+      </div>
+
+      <div class="hero-trust" data-aos>
+        <div class="trust-item"><span class="stat-num" data-count="500">0</span><span>Outfits Stitched</span></div>
+        <div class="trust-divider"></div>
+        <div class="trust-item"><span class="stat-num" data-count="300">0</span><span>Happy Clients</span></div>
+        <div class="trust-divider"></div>
+        <div class="trust-item"><span class="stat-num" data-count="10">0</span><span>Years of Craft</span></div>
+      </div>
+
+      <div class="hero-needle" aria-hidden="true">
+        <svg viewBox="0 0 40 320" width="34">
+          <ellipse cx="20" cy="28" rx="9" ry="20" fill="none" stroke="#2B2018" stroke-width="3"/>
+          <line x1="20" y1="48" x2="20" y2="300" stroke="#2B2018" stroke-width="3"/>
+        </svg>
+      </div>
+    </div>
+
+    <div class="hero-stage" aria-hidden="true">
+      <div class="stage-card">
+        <div class="stage-card-fabric">
+          <img src="custom.jpeg" alt="Custom fitted outfit" class="fabric-pattern">
+        </div>
+        <span class="stage-card-label">Custom Fit</span>
+        <span class="stage-card-tag">✂ Tailored for you</span>
+      </div>
+
+      <div class="stage-orbit orbit-1">
+        <svg viewBox="0 0 50 50" width="46"><circle cx="25" cy="25" r="20" fill="#FFF3D6" stroke="#E8932E" stroke-width="1.5"/><path d="M14,25 a11,11 0 1,0 22,0 a11,11 0 1,0 -22,0" fill="none" stroke="#FF8FAB" stroke-width="2" stroke-dasharray="3 4"/><circle cx="25" cy="25" r="3" fill="#2B2018"/></svg>
+      </div>
+
+      <div class="stage-orbit orbit-2">
+        <svg viewBox="0 0 60 30" width="64"><rect x="2" y="10" width="56" height="10" rx="5" fill="#FFFFFF" stroke="#2B2018" stroke-width="1.5"/><line x1="10" y1="10" x2="10" y2="20" stroke="#2B2018" stroke-width="1"/><line x1="20" y1="10" x2="20" y2="20" stroke="#2B2018" stroke-width="1"/><line x1="30" y1="10" x2="30" y2="20" stroke="#2B2018" stroke-width="1"/><line x1="40" y1="10" x2="40" y2="20" stroke="#2B2018" stroke-width="1"/><line x1="50" y1="10" x2="50" y2="20" stroke="#2B2018" stroke-width="1"/></svg>
+      </div>
+
+      <div class="stage-orbit orbit-3">
+        <svg viewBox="0 0 40 40" width="38"><path d="M20,4 C26,4 32,10 32,18 C32,26 26,30 20,34 C14,30 8,26 8,18 C8,10 14,4 20,4Z" fill="#FF8FAB" opacity="0.85"/></svg>
+      </div>
+
+      <div class="stage-glow"></div>
+    </div>
+  </div>
+
+  <a href="#about" class="scroll-cue" aria-label="Scroll down">
+    <span></span>
+  </a>
+</header>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="thread-divider" aria-hidden="true">
+    <svg viewBox="0 0 1200 60" preserveAspectRatio="none"><path class="thread-path" d="M0,30 C150,5 300,55 450,30 C600,5 750,55 900,30 C1050,5 1150,40 1200,30" fill="none" stroke="#E8932E" stroke-width="2" stroke-dasharray="6 6"/></svg>
+  </div>
+
+  <div class="about-inner">
+    <div class="about-portrait" data-aos>
+      <div class="portrait-frame">
+        <svg viewBox="0 0 200 220" class="portrait-illustration">
+          <circle cx="100" cy="65" r="42" fill="#2B2018"/>
+          <path d="M58,80 Q100,40 142,80 L150,130 Q100,150 50,130 Z" fill="#2B2018"/>
+          <path d="M75,180 L125,180 L135,220 L65,220 Z" fill="#FF8FAB" opacity="0.85"/>
+          <circle cx="100" cy="195" r="50" fill="none" stroke="#E8932E" stroke-width="1.5" stroke-dasharray="3 5"/>
+        </svg>
+      </div>
+      <div class="portrait-tag">10+ yrs of craft</div>
+    </div>
+
+    <div class="about-text">
+      <span class="eyebrow" data-aos>The Maker</span>
+      <h2 data-aos>Every stitch tells <em>your</em> story</h2>
+      <p data-aos>Hi, I'm Arya — I design and stitch clothing that's built around you: your shape, your taste, your occasion. From a first fitting to the final hem, every piece is handled personally, with the kind of care that mass production can't offer.</p>
+      <p data-aos>What started as a passion for thread and fabric is now a little studio in Kamothe where saris become blouses, ideas become dresses, and fabric becomes something you'll actually want to wear again and again.</p>
+
+      <ul class="about-points" data-aos>
+        <li><svg viewBox="0 0 24 24" width="16" fill="none" stroke="#E8932E" stroke-width="2.4"><path d="M5 13l4 4L19 7"/></svg> Personal fitting, not guesswork</li>
+        <li><svg viewBox="0 0 24 24" width="16" fill="none" stroke="#E8932E" stroke-width="2.4"><path d="M5 13l4 4L19 7"/></svg> Your fabric or mine — your call</li>
+        <li><svg viewBox="0 0 24 24" width="16" fill="none" stroke="#E8932E" stroke-width="2.4"><path d="M5 13l4 4L19 7"/></svg> Doorstep delivery across Navi Mumbai</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <span class="eyebrow center" data-aos>What I Do</span>
+  <h2 class="section-title center" data-aos>Services, made just for you</h2>
+
+  <div class="services-grid">
+    <article class="service-card" data-aos>
+      <div class="service-icon">
+        <svg viewBox="0 0 48 48" width="32"><path d="M24 4c-4 0-7 7-7 14 0 4 1 8 3 11l-8 13h24l-8-13c2-3 3-7 3-11 0-7-3-14-7-14z" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+      </div>
+      <h3>Custom Stitching</h3>
+      <p>Bring your own fabric or design — I'll stitch it to your exact measurements and vision.</p>
+    </article>
+
+    <article class="service-card" data-aos>
+      <div class="service-icon">
+        <svg viewBox="0 0 48 48" width="32"><path d="M14 8h20l4 10-12 6-12-6z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M18 24v16h12V24" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+      </div>
+      <h3>Designer Blouses</h3>
+      <p>Statement necklines, intricate backs, and finishing that makes your sari unforgettable.</p>
+    </article>
+
+    <article class="service-card" data-aos>
+      <div class="service-icon">
+        <svg viewBox="0 0 48 48" width="32"><path d="M24 6l8 8-4 4 4 26H16l4-26-4-4z" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+      </div>
+      <h3>Dresses</h3>
+      <p>From everyday comfort to occasion-ready silhouettes, tailored to flatter your shape.</p>
+    </article>
+
+    <article class="service-card" data-aos>
+      <div class="service-icon">
+        <svg viewBox="0 0 48 48" width="32"><path d="M16 8h16l3 10-5 22H18l-5-22z" fill="none" stroke="currentColor" stroke-width="2"/><line x1="24" y1="8" x2="24" y2="40" stroke="currentColor" stroke-width="2" stroke-dasharray="2 3"/></svg>
+      </div>
+      <h3>Kurtis</h3>
+      <p>Classic, indo-western or fusion — fitted kurtis that move and feel as good as they look.</p>
+    </article>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+  <span class="eyebrow center" data-aos>Recent Work</span>
+  <h2 class="section-title center" data-aos>A peek into the studio</h2>
+  <p class="section-sub center" data-aos>Sample placeholders — real photos coming soon ✂</p>
+
+  <div class="gallery-grid">
+    <div class="gallery-item span-2" data-aos><div class="gallery-placeholder ph-1"><img src="3.png" alt="Custom tailoring work" loading="lazy"></div></div>
+    <div class="gallery-item" data-aos><div class="gallery-placeholder ph-2"><img src="4.png" alt="Designer blouse work" loading="lazy"></div></div>
+    <div class="gallery-item" data-aos><div class="gallery-placeholder ph-3"><img src="5.png" alt="Dress stitching work" loading="lazy"></div></div>
+    <div class="gallery-item" data-aos><div class="gallery-placeholder ph-4"><img src="6.png" alt="Kurti tailoring work" loading="lazy"></div></div>
+    <div class="gallery-item span-2" data-aos><div class="gallery-placeholder ph-5"><img src="7.png" alt="Custom outfit work" loading="lazy"></div></div>
+    <div class="gallery-item" data-aos><div class="gallery-placeholder ph-6"><img src="img1.png" alt="Finished garment" loading="lazy"></div></div>
+  </div>
+</section>
+
+<!-- TESTIMONIAL / QUOTE STRIP -->
+<section class="quote-strip">
+  <div class="quote-marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Custom Stitching ✦ Designer Blouses ✦ Dresses ✦ Kurtis ✦ Made With Love ✦ </span>
+      <span>Custom Stitching ✦ Designer Blouses ✦ Dresses ✦ Kurtis ✦ Made With Love ✦ </span>
+      <span>Custom Stitching ✦ Designer Blouses ✦ Dresses ✦ Kurtis ✦ Made With Love ✦ </span>
+      <span>Custom Stitching ✦ Designer Blouses ✦ Dresses ✦ Kurtis ✦ Made With Love ✦ </span>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="contact-inner">
+    <div class="contact-text">
+      <span class="eyebrow" data-aos>Let's Create Together</span>
+      <h2 data-aos>Got an outfit in mind?</h2>
+      <p data-aos>Send a photo, a sketch, or just an idea — I'll help bring it to life. Tap below to chat directly on WhatsApp. <h5>To Know more about Prices 👇</h5></p>
+      
+
+      <a href="#" class="btn btn-primary btn-large" id="contactWhatsapp">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M17.6 6.32A8.86 8.86 0 0 0 12.02 3.5c-4.9 0-8.9 4-8.9 8.9 0 1.57.4 3.1 1.18 4.44L3 21l4.3-1.27a8.84 8.84 0 0 0 4.7 1.34h.01c4.9 0 8.9-4 8.9-8.9a8.86 8.86 0 0 0-3.31-5.85zm-5.58 13.7h-.01a7.4 7.4 0 0 1-3.77-1.03l-.27-.16-2.8.82.85-2.74-.18-.28a7.39 7.39 0 0 1-1.13-3.93c0-4.08 3.32-7.4 7.41-7.4 1.98 0 3.83.77 5.23 2.17a7.34 7.34 0 0 1 2.17 5.24c0 4.08-3.32 7.4-7.4 7.4z"/></svg>
+        Chat on WhatsApp
+      </a>
+
+      <div class="contact-details">
+        <a href="tel:+919819032584" class="contact-row">
+          <svg viewBox="0 0 24 24" width="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.81.36 1.6.7 2.34a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.74-1.27a2 2 0 0 1 2.11-.45c.74.34 1.53.57 2.34.7A2 2 0 0 1 22 16.92z"/></svg>
+          +91 - 9819032584
+        </a>
+        <a href="mailto:gawadearya@gmail.com" class="contact-row">
+          <svg viewBox="0 0 24 24" width="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M22 6l-10 7L2 6"/></svg>
+          gawadearya@gmail.com
+        </a>
+        <a href="https://www.google.com/maps/place/Sector+34,+Kamothe,+Panvel,+Maharashtra+410209/@19.019967,73.0808516,2150m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3be7c278bd8bb915:0xba4c2a381ff2bdbc!8m2!3d19.0206187!4d73.0855357!16s%2Fg%2F1hc0_srsm?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="contact-row">
+          <svg viewBox="0 0 24 24" width="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+           Sector-34, Kamothe, Navi Mumbai - 410209
+        </a>   
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-visual" aria-hidden="true">
+      <svg viewBox="0 0 300 300" class="thread-spool">
+        <circle cx="150" cy="150" r="90" fill="none" stroke="#FF8FAB" stroke-width="3" stroke-dasharray="4 8" class="spin-slow"/>
+        <circle cx="150" cy="150" r="60" fill="none" stroke="#E8932E" stroke-width="2" stroke-dasharray="2 6" class="spin-slow-rev"/>
+        <circle cx="150" cy="150" r="6" fill="#2B2018"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">Arya Gawade — The Tailor</div>
+    <p>Stitched with care in Navi Mumbai</p>
+    <a href="https://wa.me/919819032584" class="footer-whatsapp" id="footerWhatsapp">
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M17.6 6.32A8.86 8.86 0 0 0 12.02 3.5c-4.9 0-8.9 4-8.9 8.9 0 1.57.4 3.1 1.18 4.44L3 21l4.3-1.27a8.84 8.84 0 0 0 4.7 1.34h.01c4.9 0 8.9-4 8.9-8.9a8.86 8.86 0 0 0-3.31-5.85zm-5.58 13.7h-.01a7.4 7.4 0 0 1-3.77-1.03l-.27-.16-2.8.82.85-2.74-.18-.28a7.39 7.39 0 0 1-1.13-3.93c0-4.08 3.32-7.4 7.41-7.4 1.98 0 3.83.77 5.23 2.17a7.34 7.34 0 0 1 2.17 5.24c0 4.08-3.32 7.4-7.4 7.4z"/></svg>
+      WhatsApp
+    </a>
+    <p class="footer-copy">© 2026 Arya Gawade. All rights reserved.</p>
+  </div>
+</footer>
+
+<a href="https://wa.me/919819032584" class="float-whatsapp" id="floatWhatsapp" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M17.6 6.32A8.86 8.86 0 0 0 12.02 3.5c-4.9 0-8.9 4-8.9 8.9 0 1.57.4 3.1 1.18 4.44L3 21l4.3-1.27a8.84 8.84 0 0 0 4.7 1.34h.01c4.9 0 8.9-4 8.9-8.9a8.86 8.86 0 0 0-3.31-5.85zm-5.58 13.7h-.01a7.4 7.4 0 0 1-3.77-1.03l-.27-.16-2.8.82.85-2.74-.18-.28a7.39 7.39 0 0 1-1.13-3.93c0-4.08 3.32-7.4 7.41-7.4 1.98 0 3.83.77 5.23 2.17a7.34 7.34 0 0 1 2.17 5.24c0 4.08-3.32 7.4-7.4 7.4z"/></svg>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
