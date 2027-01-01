@@ -36,7 +36,7 @@ The website focuses on combining a warm, personal brand identity with a modern d
 
 ## 🌐 Live Demo
 
-[View Live Website](https://aryagawade.netlify.app/)
+[View Live Website](https://aryagawadetailor.vercel.app/)
 
 ## 💡 Project Focus
 
