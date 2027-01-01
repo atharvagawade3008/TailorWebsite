@@ -292,6 +292,42 @@ section{position:relative;}
 .service-card h3{font-size:1.2rem; margin-bottom:10px;}
 .service-card p{font-size:.9rem; color:rgba(43,32,24,0.7); line-height:1.6;}
 
+/* ===== PRICE MENU ===== */
+.price-menu{padding:100px 32px; background:var(--ink); color:var(--cream); overflow:hidden; scroll-margin-top:100px;}
+.price-menu::before{
+  content:''; position:absolute; top:-130px; right:-100px; width:360px; height:360px;
+  border:1px dashed rgba(255,201,74,0.3); border-radius:50%; pointer-events:none;
+}
+.price-menu-inner{max-width:1200px; margin:0 auto; position:relative;}
+.price-menu .eyebrow{color:var(--gold);}
+.price-menu .eyebrow::before{background:var(--gold);}
+.price-menu .section-title{color:var(--cream); margin-bottom:14px;}
+.price-menu-intro{max-width:620px; margin:0 auto 40px; text-align:center; color:rgba(255,243,214,0.72); line-height:1.7;}
+.menu-board{
+  max-width:1000px; margin:0 auto; padding:clamp(24px,5vw,52px);
+  background:var(--cream); color:var(--ink); border:1px solid var(--gold); border-radius:8px;
+  box-shadow:0 18px 50px rgba(0,0,0,0.24), inset 0 0 0 6px rgba(232,147,46,0.08);
+}
+.menu-groups{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:44px;}
+.menu-group h3{
+  display:flex; align-items:center; justify-content:space-between; gap:12px;
+  padding-bottom:14px; border-bottom:2px solid var(--amber); font-size:1.25rem;
+}
+.menu-group h3 span{font:500 .66rem 'Poppins',sans-serif; letter-spacing:.1em; color:var(--amber);}
+.menu-item{
+  display:flex; align-items:center; justify-content:space-between; gap:16px;
+  padding:18px 0; border-bottom:1px dashed rgba(43,32,24,0.24);
+}
+.menu-item h4{font-family:'Playfair Display',serif; font-size:1rem; margin-bottom:4px;}
+.menu-item p{font-size:.73rem; line-height:1.5; color:rgba(43,32,24,0.68);}
+.menu-item strong{
+  flex-shrink:0; font-family:'Playfair Display',serif; font-size:1.12rem; color:#A95E13;
+}
+.menu-board-note{
+  margin-top:28px; padding-top:18px; border-top:1px solid rgba(43,32,24,0.18);
+  text-align:center; color:rgba(43,32,24,0.66); font-size:.76rem; line-height:1.6;
+}
+
 /* ===== GALLERY ===== */
 .gallery{padding:100px 32px; background:var(--cream);}
 .gallery-grid{
@@ -459,12 +495,13 @@ section{position:relative;}
   .trust-item .stat-num{font-size:1.35rem;}
   .trust-item span:last-child{max-width:72px;}
   .hero-stage{display:none;}
-  .about, .services, .gallery, .contact{padding:70px 20px;}
+  .about, .services, .price-menu, .gallery, .contact{padding:70px 20px;}
   .about-inner{gap:38px;}
   .portrait-frame{width:min(240px,70vw); height:min(240px,70vw);}
   .about-text h2,.section-title,.contact-text h2{line-height:1.15;}
   .about-text p,.contact-text p{font-size:.95rem;}
   .services-grid{grid-template-columns:1fr;}
+  .menu-groups{grid-template-columns:1fr; gap:32px;}
   .gallery-grid{grid-template-columns:repeat(2,1fr); gap:15px;}
   .service-card{padding:28px 22px;}
   .contact-inner{gap:36px;}
@@ -488,7 +525,7 @@ section{position:relative;}
   .hero-trust{gap:10px;}
   .trust-divider{height:28px;}
   .trust-item{min-width:70px;}
-  .about, .services, .gallery, .contact{padding-inline:16px;}
+  .about, .services, .price-menu, .gallery, .contact{padding-inline:16px;}
   .section-title{margin-bottom:36px;}
   .section-sub.center{margin-top:-20px; margin-bottom:32px;}
   .marquee-track{font-size:1.05rem;}
